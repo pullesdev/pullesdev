@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:4c1d95&height=220&section=header&text=Eddy%20Luis%20Pullés%20Martín&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Scientist%20%7C%20Dominican%20Republic%20🇩🇴&descSize=16&descAlignY=55&descColor=a78bfa"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:4c1d95&height=220&section=header&text=Eddy%20Luis%20Pullés%20Martín&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Scientist%20Jr.%20%7C%20Dominican%20Republic%20🇩🇴&descSize=16&descAlignY=55&descColor=a78bfa"/>
 
 <div align="center">
 
@@ -21,7 +21,7 @@
 class EddyPulles:
     def __init__(self):
         self.name = "Eddy Luis Pullés Martín"
-        self.role = "Data Scientist"
+        self.role = "Data Scientist Jr."
         self.location = "Santo Domingo, Dominican Republic 🇩🇴"
         self.education = "Data Science"
         self.interests = ["Machine Learning", "Social Impact", "Predictive Analytics"]
@@ -39,9 +39,9 @@ class EddyPulles:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,postgresql,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,sklearn,postgresql,mysql&theme=dark" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,docker,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,docker," />
 <br/><br/>
 </div>
 
