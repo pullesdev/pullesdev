@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:4c1d95&height=220&section=header&text=Eddy%20Luis%20Pullés%20Martín&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Scientist%20Jr.%20%7C%20Dominican%20Republic%20🇩🇴&descSize=16&descAlignY=55&descColor=a78bfa"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,70:4c1d95,100:4c1d95&height=220&section=header&text=Eddy%20Luis%20Pullés%20Martín&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Scientist%20Jr.%20%7C%20Dominican%20Republic%20🇩🇴&descSize=16&descAlignY=55&descColor=a78bfa"/>
 
 <div align="center">
 
@@ -118,4 +118,4 @@ class EddyPulles:
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:4c1d95&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,70:4c1d95,100:4c1d95&height=120&section=footer"/>
